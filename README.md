@@ -104,6 +104,31 @@ Platform: Google Colab
 
 ![F1 Curve](results/BoxF1_curve.png)
 
+### Confusion Matrix Normalized
+![Confusion Matrix Normalized](results/confusion_matrix_normalized.png)
+
+
+
+## 📊 Results and Analysis
+
+The trained YOLOv8 model demonstrated strong performance in detecting and classifying vehicles across the custom dataset.
+
+### Key Observations
+
+- Successfully detected Ambulance, Car, Taxi, and Truck classes.
+- High classification accuracy with minimal confusion between classes.
+- Strong Precision and Recall performance across all categories.
+- Consistent detection results on unseen validation images.
+- Effective real-time vehicle detection suitable for intelligent traffic monitoring applications.
+
+### Performance Evaluation
+
+The confusion matrix shows that most vehicles were classified correctly, indicating that the model learned class-specific features effectively.
+
+The Precision-Recall curve demonstrates the model's ability to maintain high precision while achieving strong recall.
+
+The F1 Score curve represents the balance between Precision and Recall, indicating stable overall performance.
+
 ---
 
 ## 🔍 Sample Detection Results
@@ -113,6 +138,8 @@ Platform: Google Colab
 ![Prediction 1](results/val_batch0_pred.jpg)
 
 ![Prediction 2](results/val_batch1_pred.jpg)
+
+![Prediction 3](results/val_batch2_pred.jpg)
 
 ---
 
@@ -137,12 +164,15 @@ Vehicle-Detection-YOLOv8/
 │   ├── val_batch1_pred.jpg
 │   └── val_batch2_pred.jpg
 │
-├── input/
-│   └── sample_input.jpg
 │
-├── output/
-│   └── sample_output.jpg
+│── output/
+├──├──sample_output 1.jpg
+│  ├──sample_output 2.jpg
+│  ├──sample_output 3.jpg
+│  └──sample_output 4.jpg
+│   
 │
+│ 
 ├── docs/
 │   ├── Project_Report.pdf
 │   └── Presentation.pdf
@@ -151,14 +181,21 @@ Vehicle-Detection-YOLOv8/
 ```
 
 ---
-
 ## ⚙️ Installation
 
+Clone the repository:
+
 ```bash
-pip install ultralytics
+git clone https://github.com/ShayaanMoullim/YOLO-Vehicle-Detection-System.git
+cd YOLO-Vehicle-Detection-System
 ```
 
----
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
 
 ## ▶️ Run Detection
 
